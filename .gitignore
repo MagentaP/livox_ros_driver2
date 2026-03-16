@@ -1,4 +1,5 @@
 .vscode
 build
-package.xml
+install
+log
 __pycache__
